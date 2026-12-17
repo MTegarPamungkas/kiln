@@ -51,7 +51,7 @@ workspace:
 dev_dependencies:
   analyzer: ^14.7.0
   crypto: ^3.0.8
-  http: ^1.6.0
+  http: ^1.7.0
   kiln_extension_sdk: ^0.1.0
   kiln_store: ^0.1.0
   lints: ^6.1.0
